@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements | MochiLand.RPG</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/game.js" defer></script>
+</head>
+<body data-page="achievements">
+    <header class="topbar">
+        <a href="../index.html" class="brand"><span class="brand-icon">✿</span><span class="brand-name">MOCHILAND</span><span class="brand-subtitle">YOUR LITTLE WORLD</span></a>
+        <div class="topbar-right">
+            <div class="player-stats">
+                <div class="stat-pill coin-pill"><span>✦</span><span id="coinCount">100</span></div>
+                <div class="stat-pill level-pill"><span>LV.</span><span id="levelCount">1</span></div>
+            </div>
+            <div class="menu-wrapper">
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+                <nav class="dropdown-menu" id="dropdownMenu">
+                    <div class="dropdown-heading">EXPLORE MOCHILAND</div>
+                    <a href="../index.html" class="menu-link">⌂ <span>Dashboard</span></a>
+                    <a href="world.html" class="menu-link">🌷 <span>My World</span></a>
+                    <a href="quests.html" class="menu-link">📜 <span>Daily Quests</span></a>
+                    <a href="collection.html" class="menu-link">🎀 <span>Collection</span></a>
+                    <a href="character.html" class="menu-link">🧸 <span>Character Studio</span></a>
+                    <a href="journal.html" class="menu-link">📔 <span>Journal</span></a>
+                    <a href="minigames.html" class="menu-link">🎮 <span>Mini Games</span></a>
+                    <a href="quiz.html" class="menu-link">🧠 <span>Quiz Center</span></a>
+                    <a href="garden.html" class="menu-link">🌸 <span>Sakura Garden</span></a>
+                    <a href="shop.html" class="menu-link">🛍️ <span>Shop & Gacha</span></a>
+                    <a href="achievements.html" class="menu-link active">🏆 <span>Achievements</span></a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="page-heading">
+            <span class="section-kicker">EVERY ADVENTURE DESERVES A TROPHY</span>
+            <h1>My <span>Achievements</span></h1>
+            <p>Celebrate every milestone and see how far you've come.</p>
+        </section>
+
+        <section class="achievement-banner panel">
+            <div class="achievement-banner-icon">🏆</div>
+            <div>
+                <span class="section-kicker">YOUR ADVENTURE MILESTONES</span>
+                <h2>Little wins matter!</h2>
+                <p>Keep exploring, playing, and collecting to unlock new achievements.</p>
+            </div>
+            <div class="achievement-total">
+                <strong id="achievementCount">0</strong>
+                <span>UNLOCKED</span>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="panel-heading">
+                <div>
+                    <span class="section-kicker">YOUR TROPHY SHELF</span>
+                    <h2>Achievement Collection</h2>
+                </div>
+                <span class="heading-decoration">✧</span>
+            </div>
+            <div class="achievement-grid" id="achievementList"></div>
+        </section>
+
+        <footer class="site-footer">
+            <span>MOCHILAND · MADE WITH LOVE · 2026</span>
+            <span>✿ YOUR LITTLE WORLD, YOUR LITTLE ADVENTURE ✿</span>
+        </footer>
+    </main>
+</body>
+</html>

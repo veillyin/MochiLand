@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Games | MochiLand.RPG</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/game.js" defer></script>
+</head>
+<body data-page="minigames">
+    <header class="topbar">
+        <a href="../index.html" class="brand"><span class="brand-icon">✿</span><span class="brand-name">MOCHILAND</span><span class="brand-subtitle">YOUR LITTLE WORLD</span></a>
+        <div class="topbar-right">
+            <div class="player-stats">
+                <div class="stat-pill coin-pill"><span>✦</span><span id="coinCount">100</span></div>
+                <div class="stat-pill level-pill"><span>LV.</span><span id="levelCount">1</span></div>
+            </div>
+            <div class="menu-wrapper">
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+                <nav class="dropdown-menu" id="dropdownMenu">
+                    <div class="dropdown-heading">EXPLORE MOCHILAND</div>
+                    <a href="../index.html" class="menu-link">⌂ <span>Dashboard</span></a>
+                    <a href="world.html" class="menu-link">🌷 <span>My World</span></a>
+                    <a href="quests.html" class="menu-link">📜 <span>Daily Quests</span></a>
+                    <a href="collection.html" class="menu-link">🎀 <span>Collection</span></a>
+                    <a href="character.html" class="menu-link">🧸 <span>Character Studio</span></a>
+                    <a href="journal.html" class="menu-link">📔 <span>Journal</span></a>
+                    <a href="minigames.html" class="menu-link active">🎮 <span>Mini Games</span></a>
+                    <a href="quiz.html" class="menu-link">🧠 <span>Quiz Center</span></a>
+                    <a href="garden.html" class="menu-link">🌸 <span>Sakura Garden</span></a>
+                    <a href="shop.html" class="menu-link">🛍️ <span>Shop & Gacha</span></a>
+                    <a href="achievements.html" class="menu-link">🏆 <span>Achievements</span></a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="page-heading">
+            <span class="section-kicker">TAKE A LITTLE BREAK</span>
+            <h1>Mini <span>Games</span></h1>
+            <p>Play tiny games, challenge yourself, and have a little fun!</p>
+        </section>
+
+        <section class="game-card-grid">
+            <article class="panel game-panel">
+                <div class="game-panel-icon">🔢</div>
+                <span class="section-kicker">GAME 01</span>
+                <h2>Number Guessing</h2>
+                <p>Can you find the secret number between 1 and 20?</p>
+                <button class="primary-button" id="numberStart" type="button">Start game</button>
+                <div class="game-area" id="numberArea">
+                    <p>I'm thinking of a number between 1 and 20!</p>
+                    <div class="game-input-row">
+                        <input type="number" id="numberInput" min="1" max="20" placeholder="Your guess">
+                        <button class="small-button" id="numberGuess" type="button">Guess</button>
+                    </div>
+                    <span id="numberAttempts">Attempts: 0</span>
+                    <p class="game-result" id="numberResult"></p>
+                </div>
+            </article>
+
+            <article class="panel game-panel">
+                <div class="game-panel-icon">✊</div>
+                <span class="section-kicker">GAME 02</span>
+                <h2>Rock Paper Scissors</h2>
+                <p>Choose your move and see if you can beat Mochi!</p>
+                <div class="rps-options">
+                    <button type="button" data-rps="rock">✊<small>Rock</small></button>
+                    <button type="button" data-rps="paper">✋<small>Paper</small></button>
+                    <button type="button" data-rps="scissors">✌️<small>Scissors</small></button>
+                </div>
+                <p class="game-result" id="rpsResult">Choose your move!</p>
+            </article>
+
+            <article class="panel game-panel">
+                <div class="game-panel-icon">🃏</div>
+                <span class="section-kicker">GAME 03</span>
+                <h2>Memory Cards</h2>
+                <p>Find all matching pairs. Remember where each card is!</p>
+                <button class="primary-button" id="memoryStart" type="button">Start memory game</button>
+                <div class="memory-grid" id="memoryGrid"></div>
+                <p class="game-result" id="memoryResult"></p>
+            </article>
+
+            <article class="panel game-panel">
+                <div class="game-panel-icon">⭕</div>
+                <span class="section-kicker">GAME 04</span>
+                <h2>Tic Tac Toe</h2>
+                <p>Play against a simple computer opponent.</p>
+                <button class="primary-button" id="ticStart" type="button">New round</button>
+                <div class="tic-board" id="ticBoard">
+                    <button type="button" data-cell="0"></button>
+                    <button type="button" data-cell="1"></button>
+                    <button type="button" data-cell="2"></button>
+                    <button type="button" data-cell="3"></button>
+                    <button type="button" data-cell="4"></button>
+                    <button type="button" data-cell="5"></button>
+                    <button type="button" data-cell="6"></button>
+                    <button type="button" data-cell="7"></button>
+                    <button type="button" data-cell="8"></button>
+                </div>
+                <p class="game-result" id="ticResult">Your turn!</p>
+            </article>
+
+            <article class="panel game-panel catch-game-panel">
+                <div class="game-panel-icon">🌸</div>
+                <span class="section-kicker">GAME 05</span>
+                <h2>Catch Sakura</h2>
+                <p>Catch the falling sakura petals before time runs out.</p>
+                <button class="primary-button" id="catchStart" type="button">Start catching</button>
+                <div class="catch-area" id="catchArea">
+                    <span class="catch-instruction">Press start to play!</span>
+                </div>
+                <p class="game-result" id="catchStatus">Score: 0</p>
+            </article>
+        </section>
+
+        <footer class="site-footer">
+            <span>MOCHILAND · MADE WITH LOVE · 2026</span>
+            <span>✿ YOUR LITTLE WORLD, YOUR LITTLE ADVENTURE ✿</span>
+        </footer>
+    </main>
+</body>
+</html>

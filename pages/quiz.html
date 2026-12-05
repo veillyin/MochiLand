@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Center | MochiLand.RPG</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/game.js" defer></script>
+</head>
+<body data-page="quiz">
+    <header class="topbar">
+        <a href="../index.html" class="brand"><span class="brand-icon">✿</span><span class="brand-name">MOCHILAND</span><span class="brand-subtitle">YOUR LITTLE WORLD</span></a>
+        <div class="topbar-right">
+            <div class="player-stats">
+                <div class="stat-pill coin-pill"><span>✦</span><span id="coinCount">100</span></div>
+                <div class="stat-pill level-pill"><span>LV.</span><span id="levelCount">1</span></div>
+            </div>
+            <div class="menu-wrapper">
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+                <nav class="dropdown-menu" id="dropdownMenu">
+                    <div class="dropdown-heading">EXPLORE MOCHILAND</div>
+                    <a href="../index.html" class="menu-link">⌂ <span>Dashboard</span></a>
+                    <a href="world.html" class="menu-link">🌷 <span>My World</span></a>
+                    <a href="quests.html" class="menu-link">📜 <span>Daily Quests</span></a>
+                    <a href="collection.html" class="menu-link">🎀 <span>Collection</span></a>
+                    <a href="character.html" class="menu-link">🧸 <span>Character Studio</span></a>
+                    <a href="journal.html" class="menu-link">📔 <span>Journal</span></a>
+                    <a href="minigames.html" class="menu-link">🎮 <span>Mini Games</span></a>
+                    <a href="quiz.html" class="menu-link active">🧠 <span>Quiz Center</span></a>
+                    <a href="garden.html" class="menu-link">🌸 <span>Sakura Garden</span></a>
+                    <a href="shop.html" class="menu-link">🛍️ <span>Shop & Gacha</span></a>
+                    <a href="achievements.html" class="menu-link">🏆 <span>Achievements</span></a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="page-heading">
+            <span class="section-kicker">A LITTLE CHALLENGE FOR YOUR BRAIN</span>
+            <h1>Quiz <span>Center</span></h1>
+            <p>Pick a category, answer the questions, and collect your quiz rewards.</p>
+        </section>
+
+        <section class="quiz-banner panel">
+            <div class="quiz-banner-icon">🧠</div>
+            <div>
+                <span class="section-kicker">THINK, LEARN, AND HAVE FUN</span>
+                <h2>Ready for a brain adventure?</h2>
+                <p>Choose a topic and see how many questions you can answer correctly.</p>
+                <small>This is a fun knowledge quiz, not an official IQ test.</small>
+            </div>
+        </section>
+
+        <section class="panel quiz-panel">
+            <div class="quiz-setup" id="quizSetup">
+                <span class="section-kicker">CHOOSE YOUR CATEGORY</span>
+                <h2>What would you like to play?</h2>
+                <select id="quizCategorySelect">
+                    <option value="logic">Logic & Reasoning</option>
+                    <option value="math">Mathematics</option>
+                    <option value="general">General Knowledge</option>
+                    <option value="english">English</option>
+                    <option value="japanese">Japanese</option>
+                </select>
+                <button class="primary-button" id="quizStart" type="button">Start quiz ✧</button>
+            </div>
+
+            <div class="quiz-game" id="quizGame">
+                <div class="quiz-topline">
+                    <span id="quizCategory">LOGIC & REASONING</span>
+                    <span id="quizProgress">Question 1 / 5</span>
+                </div>
+                <div class="quiz-progress-track">
+                    <div class="quiz-progress-fill" id="quizProgressBar"></div>
+                </div>
+                <h2 id="quizQuestion">Your question will appear here.</h2>
+                <div class="quiz-options" id="quizOptions"></div>
+                <p class="quiz-feedback" id="quizFeedback"></p>
+            </div>
+
+            <div class="quiz-result" id="quizResult">
+                <div class="quiz-result-icon">🏅</div>
+                <span class="section-kicker">QUIZ COMPLETED</span>
+                <h2>Your results are ready!</h2>
+                <p id="quizScore"></p>
+                <p id="quizReward"></p>
+                <button class="primary-button" id="quizAgain" type="button">Play again</button>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <span>MOCHILAND · MADE WITH LOVE · 2026</span>
+            <span>✿ YOUR LITTLE WORLD, YOUR LITTLE ADVENTURE ✿</span>
+        </footer>
+    </main>
+</body>
+</html>
