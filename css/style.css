@@ -2931,3 +2931,445 @@ select:focus-visible {
         font-size: 14px;
     }
 }
+
+
+/* MY WORLD */
+
+.world-scene {
+    padding: 0;
+    overflow: hidden;
+    border: 3px solid #ead5df;
+    box-shadow: 6px 6px 0 #ead6dc;
+}
+
+.world-sky {
+    height: 390px;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background: linear-gradient(
+        to bottom,
+        #b9e2ef 0%,
+        #d9edf0 58%,
+        #eaf0d8 100%
+    );
+}
+
+.world-sun {
+    position: absolute;
+    top: 38px;
+    right: 12%;
+    z-index: 1;
+    width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    color: #e9ae53;
+    background: #ffe7a8;
+    border: 5px solid #f8d68e;
+    border-radius: 50%;
+    font-size: 32px;
+    box-shadow: 0 0 0 12px #ffe7a833;
+}
+
+.world-cloud {
+    position: absolute;
+    z-index: 1;
+    color: white;
+    font-size: 55px;
+    opacity: .85;
+    animation: worldCloudMove 18s linear infinite alternate;
+}
+
+.cloud-a {
+    top: 55px;
+    left: 12%;
+}
+
+.cloud-b {
+    top: 115px;
+    right: 30%;
+    transform: scale(.7);
+    animation-delay: -8s;
+}
+
+@keyframes worldCloudMove {
+    from { translate: -12px 0; }
+    to { translate: 18px 0; }
+}
+
+.world-star {
+    position: absolute;
+    z-index: 2;
+    color: #fff8cb;
+    font-size: 22px;
+    animation: worldTwinkle 1.8s ease-in-out infinite alternate;
+}
+
+.world-star-a {
+    top: 80px;
+    left: 42%;
+}
+
+.world-star-b {
+    top: 160px;
+    right: 16%;
+    animation-delay: .8s;
+}
+
+@keyframes worldTwinkle {
+    from { opacity: .35; transform: scale(.8); }
+    to { opacity: 1; transform: scale(1.2); }
+}
+
+.world-mountain {
+    position: absolute;
+    z-index: 1;
+    bottom: 100px;
+    width: 350px;
+    height: 230px;
+    background: #a8cbb0;
+    border-radius: 48% 52% 0 0;
+}
+
+.mountain-a {
+    left: -100px;
+    transform: rotate(-12deg);
+}
+
+.mountain-b {
+    right: -100px;
+    bottom: 85px;
+    width: 420px;
+    height: 260px;
+    background: #b8d5b2;
+    transform: rotate(12deg);
+}
+
+.world-ground {
+    position: absolute;
+    z-index: 2;
+    bottom: 0;
+    left: -5%;
+    width: 110%;
+    height: 155px;
+    background: #9cc58e;
+    border-top: 9px solid #83b17e;
+    border-radius: 50% 50% 0 0 / 20% 20% 0 0;
+}
+
+.world-path {
+    position: absolute;
+    z-index: 3;
+    bottom: -65px;
+    left: 38%;
+    width: 170px;
+    height: 210px;
+    background: #e9d5b3;
+    border: 5px solid #d5bd9d;
+    border-radius: 50% 50% 0 0;
+    transform: rotate(-12deg);
+}
+
+.world-house {
+    position: absolute;
+    z-index: 5;
+    bottom: 105px;
+    left: 43%;
+    width: 125px;
+    height: 120px;
+}
+
+.world-house-roof {
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    left: -8px;
+    width: 0;
+    height: 0;
+    border-left: 70px solid transparent;
+    border-right: 70px solid transparent;
+    border-bottom: 57px solid #bd8490;
+    filter: drop-shadow(4px 4px 0 #936c79);
+}
+
+.world-house-body {
+    position: absolute;
+    bottom: 0;
+    left: 12px;
+    width: 100px;
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: #fff0d7;
+    border: 5px solid #a9787f;
+    box-shadow: 4px 5px 0 #84666b55;
+}
+
+.world-house-body span {
+    width: 22px;
+    height: 25px;
+    display: grid;
+    place-items: center;
+    background: #b9dce9;
+    border: 3px solid #a9787f;
+    color: #fff;
+    font-size: 12px;
+}
+
+.world-tree {
+    position: absolute;
+    z-index: 5;
+    bottom: 105px;
+    font-size: 65px;
+    filter: drop-shadow(4px 5px 0 #66845b44);
+}
+
+.tree-a { left: 12%; }
+.tree-b { right: 13%; }
+.tree-c { right: 3%; font-size: 54px; }
+
+.world-slime {
+    position: absolute;
+    z-index: 7;
+    bottom: 48px;
+    left: 61%;
+    width: 42px;
+    height: 32px;
+    display: grid;
+    place-items: center;
+    color: transparent;
+    background: #a9d8e7;
+    border: 3px solid #75a9ba;
+    border-radius: 50% 50% 35% 35%;
+    box-shadow: 3px 4px 0 #729eaa55;
+    animation: slimeBounce 1.5s ease-in-out infinite;
+}
+
+.world-slime::before {
+    content: "••";
+    color: #567b83;
+    font-size: 13px;
+    letter-spacing: 5px;
+    transform: translateX(2px);
+}
+
+@keyframes slimeBounce {
+    0%, 100% { transform: translateY(0) scaleX(1); }
+    50% { transform: translateY(-9px) scaleX(.94); }
+}
+
+.world-flower {
+    position: absolute;
+    z-index: 6;
+    bottom: 30px;
+    font-size: 25px;
+    animation: flowerSway 2s ease-in-out infinite alternate;
+}
+
+.flower-a { left: 20%; }
+.flower-b { left: 75%; animation-delay: .5s; }
+.flower-c { right: 17%; animation-delay: 1s; }
+
+@keyframes flowerSway {
+    from { transform: rotate(-8deg); }
+    to { transform: rotate(8deg); }
+}
+
+.world-scene-caption {
+    padding: 22px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background: #fffaf5;
+}
+
+.world-scene-caption h2 {
+    margin: 8px 0;
+    font-size: 22px;
+    font-weight: 1000;
+}
+
+.world-scene-caption p {
+    color: var(--brown-light);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.location-badge {
+    padding: 9px 13px;
+    flex-shrink: 0;
+    background: #fff1d2;
+    border: 2px solid #f0dfb7;
+    color: #a77c37;
+    font-size: 9px;
+    font-weight: 1000;
+}
+
+.location-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.location-card {
+    min-width: 0;
+    padding: 13px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    background: #fff;
+    border: 2px solid var(--border);
+    box-shadow: 3px 3px 0 #efdee3;
+    color: var(--brown);
+    transition: .2s ease;
+}
+
+.location-card:hover {
+    transform: translateY(-5px);
+    border-color: #e6b4c6;
+    box-shadow: 5px 7px 0 #efdee3;
+}
+
+.location-art {
+    width: 100%;
+    min-height: 100px;
+    display: grid;
+    place-items: center;
+    font-size: 48px;
+    border: 2px solid #ffffff;
+    box-shadow: inset 0 0 0 2px #ffffff66;
+}
+
+.meadow-art {
+    background: linear-gradient(#cce9ed 0 50%, #a9ce9d 50%);
+}
+
+.sakura-art {
+    background: linear-gradient(#f8dce8 0 50%, #b6d49e 50%);
+}
+
+.lake-art {
+    background: linear-gradient(#cbd9ed 0 50%, #8db8cf 50%);
+}
+
+.market-art {
+    background: linear-gradient(#f5e4c9 0 50%, #c9d7a9 50%);
+}
+
+.location-card strong {
+    font-size: 13px;
+    font-weight: 1000;
+    text-align: center;
+}
+
+.location-card small {
+    color: var(--brown-light);
+    font-size: 10px;
+    text-align: center;
+}
+
+.location-status {
+    margin-top: 5px;
+    padding: 5px 8px;
+    background: #edf5e9;
+    color: #6e9869;
+    font-size: 8px;
+    font-weight: 1000;
+    letter-spacing: 1px;
+}
+
+.location-card.visited {
+    border-color: #b8d5ad;
+    background: #fbfff8;
+}
+
+.location-card.visited .location-status {
+    background: #dcefd5;
+    color: #578253;
+}
+
+.world-message {
+    padding: 13px 15px;
+    background: #fff5f8;
+    border: 1px dashed #e8c5d2;
+}
+
+@media (max-width: 900px) {
+    .location-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .world-sky {
+        height: 280px;
+    }
+
+    .world-sun {
+        width: 48px;
+        height: 48px;
+        font-size: 23px;
+        right: 10%;
+    }
+
+    .world-house {
+        transform: scale(.75);
+        transform-origin: bottom center;
+        left: 38%;
+        bottom: 90px;
+    }
+
+    .world-tree {
+        font-size: 43px;
+        bottom: 90px;
+    }
+
+    .tree-c {
+        font-size: 38px;
+    }
+
+    .world-ground {
+        height: 115px;
+    }
+
+    .world-path {
+        left: 33%;
+        width: 130px;
+    }
+
+    .world-scene-caption {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 17px;
+    }
+
+    .world-scene-caption h2 {
+        font-size: 18px;
+    }
+
+    .location-grid {
+        gap: 9px;
+    }
+
+    .location-card {
+        padding: 9px;
+    }
+
+    .location-art {
+        min-height: 85px;
+        font-size: 38px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .world-cloud,
+    .world-star,
+    .world-slime,
+    .world-flower {
+        animation: none;
+    }
+}
