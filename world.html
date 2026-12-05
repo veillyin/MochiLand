@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My World | MochiLand.RPG</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/game.js" defer></script>
+</head>
+<body data-page="world">
+    <header class="topbar">
+        <a href="../index.html" class="brand">
+            <span class="brand-icon">✿</span>
+            <span class="brand-name">MOCHILAND</span>
+            <span class="brand-subtitle">YOUR LITTLE WORLD</span>
+        </a>
+        <div class="topbar-right">
+            <div class="player-stats">
+                <div class="stat-pill coin-pill"><span>✦</span><span id="coinCount">100</span></div>
+                <div class="stat-pill level-pill"><span>LV.</span><span id="levelCount">1</span></div>
+            </div>
+            <div class="menu-wrapper">
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+                <nav class="dropdown-menu" id="dropdownMenu">
+                    <div class="dropdown-heading">EXPLORE MOCHILAND</div>
+                    <a href="../index.html" class="menu-link">⌂ <span>Dashboard</span></a>
+                    <a href="world.html" class="menu-link active">🌷 <span>My World</span></a>
+                    <a href="quests.html" class="menu-link">📜 <span>Daily Quests</span></a>
+                    <a href="collection.html" class="menu-link">🎀 <span>Collection</span></a>
+                    <a href="character.html" class="menu-link">🧸 <span>Character Studio</span></a>
+                    <a href="journal.html" class="menu-link">📔 <span>Journal</span></a>
+                    <a href="minigames.html" class="menu-link">🎮 <span>Mini Games</span></a>
+                    <a href="quiz.html" class="menu-link">🧠 <span>Quiz Center</span></a>
+                    <a href="garden.html" class="menu-link">🌸 <span>Sakura Garden</span></a>
+                    <a href="shop.html" class="menu-link">🛍️ <span>Shop & Gacha</span></a>
+                    <a href="achievements.html" class="menu-link">🏆 <span>Achievements</span></a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="page-heading">
+            <span class="section-kicker">A PLACE TO CALL YOUR OWN</span>
+            <h1>My <span>Little World</span></h1>
+            <p>Take a walk around MochiLand and discover its tiny magical places.</p>
+        </section>
+
+        <section class="world-scene panel">
+            <div class="world-sky">
+                <span class="world-sun">☀</span>
+                <span class="world-cloud cloud-a">☁</span>
+                <span class="world-cloud cloud-b">☁</span>
+                <span class="world-star world-star-a">✦</span>
+                <span class="world-star world-star-b">✧</span>
+                <div class="world-mountain mountain-a"></div>
+                <div class="world-mountain mountain-b"></div>
+                <div class="world-ground"></div>
+                <div class="world-house">
+                    <div class="world-house-roof"></div>
+                    <div class="world-house-body"><span>▣</span><span>▯</span></div>
+                </div>
+                <div class="world-tree tree-a">🌳</div>
+                <div class="world-tree tree-b">🌸</div>
+                <div class="world-tree tree-c">🌲</div>
+                <div class="world-path"></div>
+                <div class="world-slime">●</div>
+                <div class="world-flower flower-a">🌼</div>
+                <div class="world-flower flower-b">🌷</div>
+                <div class="world-flower flower-c">🌸</div>
+            </div>
+            <div class="world-scene-caption">
+                <div>
+                    <span class="section-kicker">WELCOME TO</span>
+                    <h2>Mochi Meadow</h2>
+                    <p>A peaceful little place filled with flowers, friendly creatures, and hidden surprises.</p>
+                </div>
+                <span class="location-badge">☀ SUNNY DAY</span>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="panel-heading">
+                <div>
+                    <span class="section-kicker">CHOOSE A DESTINATION</span>
+                    <h2>Explore Locations</h2>
+                </div>
+            </div>
+            <div class="location-grid">
+                <button class="location-card" data-visit="Mochi Meadow" type="button">
+                    <span class="location-art meadow-art">🌳</span>
+                    <strong>Mochi Meadow</strong>
+                    <small>A quiet green field</small>
+                    <span class="location-status">AVAILABLE</span>
+                </button>
+                <button class="location-card" data-visit="Sakura Garden" type="button">
+                    <span class="location-art sakura-art">🌸</span>
+                    <strong>Sakura Garden</strong>
+                    <small>A garden of pink blossoms</small>
+                    <span class="location-status">AVAILABLE</span>
+                </button>
+                <button class="location-card" data-visit="Starry Lake" type="button">
+                    <span class="location-art lake-art">🌙</span>
+                    <strong>Starry Lake</strong>
+                    <small>A peaceful place at night</small>
+                    <span class="location-status">AVAILABLE</span>
+                </button>
+                <button class="location-card" data-visit="Mochi Market" type="button">
+                    <span class="location-art market-art">🏡</span>
+                    <strong>Mochi Market</strong>
+                    <small>Find little treasures</small>
+                    <span class="location-status">AVAILABLE</span>
+                </button>
+            </div>
+            <p class="world-message" id="worldMessage">Choose a place to explore!</p>
+        </section>
+
+        <footer class="site-footer">
+            <span>MOCHILAND · MADE WITH LOVE · 2026</span>
+            <span>✿ YOUR LITTLE WORLD, YOUR LITTLE ADVENTURE ✿</span>
+        </footer>
+    </main>
+</body>
+</html>

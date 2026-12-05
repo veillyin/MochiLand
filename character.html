@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Studio | MochiLand.RPG</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/game.js" defer></script>
+</head>
+<body data-page="character">
+    <header class="topbar">
+        <a href="../index.html" class="brand"><span class="brand-icon">✿</span><span class="brand-name">MOCHILAND</span><span class="brand-subtitle">YOUR LITTLE WORLD</span></a>
+        <div class="topbar-right">
+            <div class="player-stats">
+                <div class="stat-pill coin-pill"><span>✦</span><span id="coinCount">100</span></div>
+                <div class="stat-pill level-pill"><span>LV.</span><span id="levelCount">1</span></div>
+            </div>
+            <div class="menu-wrapper">
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+                <nav class="dropdown-menu" id="dropdownMenu">
+                    <div class="dropdown-heading">EXPLORE MOCHILAND</div>
+                    <a href="../index.html" class="menu-link">⌂ <span>Dashboard</span></a>
+                    <a href="world.html" class="menu-link">🌷 <span>My World</span></a>
+                    <a href="quests.html" class="menu-link">📜 <span>Daily Quests</span></a>
+                    <a href="collection.html" class="menu-link">🎀 <span>Collection</span></a>
+                    <a href="character.html" class="menu-link active">🧸 <span>Character Studio</span></a>
+                    <a href="journal.html" class="menu-link">📔 <span>Journal</span></a>
+                    <a href="minigames.html" class="menu-link">🎮 <span>Mini Games</span></a>
+                    <a href="quiz.html" class="menu-link">🧠 <span>Quiz Center</span></a>
+                    <a href="garden.html" class="menu-link">🌸 <span>Sakura Garden</span></a>
+                    <a href="shop.html" class="menu-link">🛍️ <span>Shop & Gacha</span></a>
+                    <a href="achievements.html" class="menu-link">🏆 <span>Achievements</span></a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="page-heading">
+            <span class="section-kicker">MAKE YOUR OWN STYLE</span>
+            <h1>Character <span>Studio</span></h1>
+            <p>Give your little adventurer a style that feels just right.</p>
+        </section>
+
+        <section class="character-studio-layout">
+            <div class="panel character-editor-preview">
+                <span class="section-kicker">LIVE PREVIEW</span>
+                <div class="studio-stage">
+                    <div class="studio-sparkle sparkle-a">✦</div>
+                    <div class="studio-sparkle sparkle-b">✧</div>
+                    <div class="studio-platform"></div>
+                    <div class="studio-character" id="characterPreview">
+                        <div class="studio-hair"></div>
+                        <div class="studio-head">
+                            <span class="studio-eye left"></span>
+                            <span class="studio-eye right"></span>
+                            <span class="studio-blush left"></span>
+                            <span class="studio-blush right"></span>
+                            <span class="studio-smile">⌣</span>
+                    </div>
+                        <div class="studio-outfit"></div>
+                        <div class="studio-skirt"></div>
+                        <div class="studio-shoes"></div>
+                    </div>
+                </div>
+                <div class="preview-name">
+                    <strong>Little Mochi</strong>
+                    <span>Your one-of-a-kind adventurer</span>
+                </div>
+            </div>
+
+            <div class="panel character-options">
+                <span class="section-kicker">CUSTOMIZE YOUR LOOK</span>
+                <h2>Style Settings</h2>
+
+                <div class="color-option">
+                    <label for="hairColor">Hair Color</label>
+                    <div class="color-input-row">
+                        <span>Choose your hair shade</span>
+                        <input type="color" id="hairColor" value="#ffadd1">
+                    </div>
+                </div>
+
+                <div class="color-option">
+                    <label for="outfitColor">Outfit Color</label>
+                    <div class="color-input-row">
+                        <span>Choose your outfit shade</span>
+                        <input type="color" id="outfitColor" value="#a9d9ef">
+                    </div>
+                </div>
+
+                <div class="color-option">
+                    <label for="skirtColor">Skirt Color</label>
+                    <div class="color-input-row">
+                        <span>Choose your skirt shade</span>
+                        <input type="color" id="skirtColor" value="#cbb5f1">
+                    </div>
+                </div>
+
+                <div class="preset-colors">
+                    <span>QUICK COLOR IDEAS</span>
+                    <div class="preset-row">
+                        <button type="button" data-preset="hairColor" data-color="#ffadd1" style="--swatch:#ffadd1" aria-label="Pink hair"></button>
+                        <button type="button" data-preset="hairColor" data-color="#9b705b" style="--swatch:#9b705b" aria-label="Brown hair"></button>
+                        <button type="button" data-preset="hairColor" data-color="#8e9bd4" style="--swatch:#8e9bd4" aria-label="Lavender hair"></button>
+                        <button type="button" data-preset="hairColor" data-color="#d9b66e" style="--swatch:#d9b66e" aria-label="Blonde hair"></button>
+                        <button type="button" data-preset="hairColor" data-color="#6e788f" style="--swatch:#6e788f" aria-label="Grey hair"></button>
+                    </div>
+                </div>
+
+                <button class="primary-button save-character-button" id="saveCharacter" type="button">Save my character ✧</button>
+                <p class="form-message" id="characterMessage">Your style is ready to be saved!</p>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <span>MOCHILAND · MADE WITH LOVE · 2026</span>
+            <span>✿ YOUR LITTLE WORLD, YOUR LITTLE ADVENTURE ✿</span>
+        </footer>
+    </main>
+</body>
+</html>

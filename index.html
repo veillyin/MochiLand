@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff5f8">
+    <title>MochiLand.RPG | Your Little World</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/game.js" defer></script>
+</head>
+<body data-page="home">
+
+    <div class="page-background">
+        <div class="background-sparkle sparkle-one">✦</div>
+        <div class="background-sparkle sparkle-two">✧</div>
+        <div class="background-sparkle sparkle-three">✦</div>
+        <div class="background-sparkle sparkle-four">✧</div>
+    </div>
+
+    <header class="topbar">
+        <a href="index.html" class="brand">
+            <span class="brand-icon">✿</span>
+            <span class="brand-name">MOCHILAND</span>
+            <span class="brand-subtitle">YOUR LITTLE WORLD</span>
+        </a>
+
+        <div class="topbar-right">
+            <div class="player-stats">
+                <div class="stat-pill coin-pill">
+                    <span>✦</span>
+                    <span id="coinCount">100</span>
+                </div>
+                <div class="stat-pill level-pill">
+                    <span>LV.</span>
+                    <span id="levelCount">1</span>
+                </div>
+            </div>
+
+            <div class="menu-wrapper">
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <nav class="dropdown-menu" id="dropdownMenu">
+                    <div class="dropdown-heading">EXPLORE MOCHILAND</div>
+                    <a href="index.html" class="menu-link active">⌂ <span>Dashboard</span></a>
+                    <a href="pages/world.html" class="menu-link">🌷 <span>My World</span></a>
+                    <a href="pages/quests.html" class="menu-link">📜 <span>Daily Quests</span></a>
+                    <a href="pages/collection.html" class="menu-link">🎀 <span>Collection</span></a>
+                    <a href="pages/character.html" class="menu-link">🧸 <span>Character Studio</span></a>
+                    <a href="pages/journal.html" class="menu-link">📔 <span>Journal</span></a>
+                    <a href="pages/minigames.html" class="menu-link">🎮 <span>Mini Games</span></a>
+                    <a href="pages/quiz.html" class="menu-link">🧠 <span>Quiz Center</span></a>
+                    <a href="pages/garden.html" class="menu-link">🌸 <span>Sakura Garden</span></a>
+                    <a href="pages/shop.html" class="menu-link">🛍️ <span>Shop & Gacha</span></a>
+                    <a href="pages/achievements.html" class="menu-link">🏆 <span>Achievements</span></a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content dashboard-page">
+
+        <section class="welcome-section">
+            <div class="welcome-copy">
+                <div class="eyebrow"><span class="eyebrow-dot"></span> A NEW DAY IN MOCHILAND</div>
+                <h1>Welcome back,<br><span>little adventurer!</span></h1>
+                <p>Your tiny world is waiting for you. Explore, collect, play, and make today a little more magical.</p>
+                <a href="pages/world.html" class="primary-button">Explore my world <span>→</span></a>
+            </div>
+
+            <div class="welcome-art">
+                <div class="sun-orb"></div>
+                <div class="cloud cloud-one"></div>
+                <div class="cloud cloud-two"></div>
+                <div class="floating-star star-one">✦</div>
+                <div class="floating-star star-two">✧</div>
+                <div class="floating-star star-three">✦</div>
+                <div class="welcome-hill hill-back"></div>
+                <div class="welcome-hill hill-front"></div>
+                <div class="pixel-tree tree-left">
+                    <div class="tree-top">🌳</div>
+                    <div class="tree-trunk"></div>
+                </div>
+                <div class="pixel-house">
+                    <div class="house-roof"></div>
+                    <div class="house-body">
+                        <div class="house-window"></div>
+                        <div class="house-door"></div>
+                    </div>
+                    <div class="house-flower flower-left">🌼</div>
+                    <div class="house-flower flower-right">🌷</div>
+                </div>
+                <div class="pixel-tree tree-right">
+                    <div class="tree-top">🌸</div>
+                    <div class="tree-trunk"></div>
+                </div>
+                <div class="mascot">
+                    <div class="mascot-crown">♛</div>
+                    <div class="mascot-face">
+                        <span class="mascot-eye eye-left"></span>
+                        <span class="mascot-eye eye-right"></span>
+                        <span class="mascot-cheek cheek-left"></span>
+                        <span class="mascot-cheek cheek-right"></span>
+                        <span class="mascot-mouth">⌣</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard-stats">
+            <article class="overview-card level-card">
+                <div class="overview-icon">⭐</div>
+                <div class="overview-info">
+                    <span class="overview-label">CURRENT LEVEL</span>
+                    <strong id="homeLevel">Level 1</strong>
+                    <div class="exp-track">
+                        <div class="exp-fill" id="expBar"></div>
+                    </div>
+                    <span class="exp-caption" id="expText">0 / 100 EXP</span>
+                </div>
+            </article>
+
+            <article class="overview-card coin-card">
+                <div class="overview-icon">🪙</div>
+                <div class="overview-info">
+                    <span class="overview-label">MOCHI COINS</span>
+                    <strong id="homeCoins">100</strong>
+                    <span class="overview-caption">Your little fortune</span>
+                </div>
+            </article>
+
+            <article class="overview-card date-card">
+                <div class="overview-icon">📅</div>
+                <div class="overview-info">
+                    <span class="overview-label">TODAY'S DATE</span>
+                    <strong id="todayDate">Loading...</strong>
+                    <span class="overview-caption">A fresh new adventure</span>
+                </div>
+            </article>
+        </section>
+
+        <section class="dashboard-grid">
+            <div class="dashboard-main-column">
+
+                <section class="panel daily-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <span class="section-kicker">YOUR DAILY ROUTINE</span>
+                            <h2>Daily Adventure</h2>
+                        </div>
+                        <span class="heading-decoration">✧</span>
+                    </div>
+
+                    <div class="daily-reward-card">
+                        <div class="reward-art">🎁</div>
+                        <div class="reward-copy">
+                            <span class="reward-tag">DAILY BONUS</span>
+                            <h3>A little gift for you!</h3>
+                            <p>Come back every day and collect your daily reward.</p>
+                        </div>
+                        <button class="small-button" id="dailyReward" type="button">Claim</button>
+                    </div>
+                    <p class="reward-message" id="rewardMessage">Your daily surprise is waiting!</p>
+                </section>
+
+                <section class="panel shortcut-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <span class="section-kicker">PICK YOUR ADVENTURE</span>
+                            <h2>Quick Activities</h2>
+                        </div>
+                    </div>
+
+                    <div class="activity-grid">
+                        <a href="pages/quests.html" class="activity-card activity-quest">
+                            <span class="activity-icon">📜</span>
+                            <strong>Daily Quests</strong>
+                            <small>Complete your tasks</small>
+                            <span class="activity-arrow">↗</span>
+                        </a>
+
+                        <a href="pages/minigames.html" class="activity-card activity-game">
+                            <span class="activity-icon">🎮</span>
+                            <strong>Mini Games</strong>
+                            <small>Play something fun</small>
+                            <span class="activity-arrow">↗</span>
+                        </a>
+
+                        <a href="pages/garden.html" class="activity-card activity-garden">
+                            <span class="activity-icon">🌸</span>
+                            <strong>Sakura Garden</strong>
+                            <small>Grow your flowers</small>
+                            <span class="activity-arrow">↗</span>
+                        </a>
+
+                        <a href="pages/quiz.html" class="activity-card activity-quiz">
+                            <span class="activity-icon">🧠</span>
+                            <strong>Quiz Center</strong>
+                            <small>Test your knowledge</small>
+                            <span class="activity-arrow">↗</span>
+                        </a>
+                    </div>
+                </section>
+
+                <section class="panel activity-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <span class="section-kicker">YOUR LITTLE MEMORIES</span>
+                            <h2>Recent Activity</h2>
+                        </div>
+                        <a href="pages/journal.html" class="text-link">Open journal ↗</a>
+                    </div>
+                    <div class="recent-activity-list" id="recentActivity">
+                        <div class="empty-state">
+                            <span>🍡</span>
+                            <p>Your adventure log is still empty.</p>
+                            <small>Start exploring to create your first memory!</small>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <aside class="dashboard-side-column">
+
+                <section class="panel character-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <span class="section-kicker">YOUR LITTLE PARTNER</span>
+                            <h2>My Character</h2>
+                        </div>
+                        <a href="pages/character.html" class="icon-link">↗</a>
+                    </div>
+
+                    <div class="character-display">
+                        <div class="character-platform"></div>
+                        <div class="character-avatar">
+                            <div class="avatar-hair"></div>
+                            <div class="avatar-head">
+                                <span class="avatar-eye left"></span>
+                                <span class="avatar-eye right"></span>
+                                <span class="avatar-blush left"></span>
+                                <span class="avatar-blush right"></span>
+                                <span class="avatar-smile">⌣</span>
+                            </div>
+                            <div class="avatar-body"></div>
+                            <div class="avatar-feet"></div>
+                        </div>
+                        <span class="character-sparkle sparkle-a">✦</span>
+                        <span class="character-sparkle sparkle-b">✧</span>
+                    </div>
+
+                    <div class="character-details">
+                        <strong>Little Mochi</strong>
+                        <span id="homeLevelText">Level 1 Adventurer</span>
+                    </div>
+                    <a href="pages/character.html" class="secondary-button">Customize character</a>
+                </section>
+
+                <section class="panel collection-preview">
+                    <div class="panel-heading">
+                        <div>
+                            <span class="section-kicker">YOUR TREASURES</span>
+                            <h2>Collection</h2>
+                        </div>
+                        <a href="pages/collection.html" class="icon-link">↗</a>
+                    </div>
+
+                    <div class="collection-mini-grid">
+                        <div class="mini-item">🌷</div>
+                        <div class="mini-item">🍓</div>
+                        <div class="mini-item">🧸</div>
+                        <div class="mini-item locked">?</div>
+                    </div>
+                    <a href="pages/collection.html" class="text-link collection-link">View all treasures →</a>
+                </section>
+
+                <section class="quote-card">
+                    <span class="quote-sparkle">✧</span>
+                    <p>“Small steps can lead to the most wonderful adventures.”</p>
+                    <span class="quote-author">— MOCHILAND NOTES</span>
+                </section>
+
+            </aside>
+        </section>
+
+        <footer class="site-footer">
+            <span>MOCHILAND · MADE WITH LOVE · 2026</span>
+            <span>✿ YOUR LITTLE WORLD, YOUR LITTLE ADVENTURE ✿</span>
+        </footer>
+
+    </main>
+
+</body>
+</html>
